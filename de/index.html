@@ -23,7 +23,7 @@
     <main>
       <article>
         <h1>Datenschutzerklärung</h1>
-        <p class="updated">FlashAI · Zuletzt aktualisiert: 22. November 2026</p>
+        <p class="updated">FlashAI · Zuletzt aktualisiert: 15. Dezember 2026</p>
         <p class="note">Diese Seite ist eine Übersetzung. Bei Abweichungen gilt die <a href="https://truonghuy10.github.io/flashai-privacy-policy/en/">englische Fassung</a>.</p>
         <p>Diese Erklärung beschreibt, wie FlashAI Informationen erhebt, nutzt und schützt, wenn du die App verwendest. Das Lesen dieser Erklärung bedeutet nicht, dass du der Übermittlung von Daten an OpenAI zustimmst; KI-Funktionen erfordern deine gesonderte Einwilligung.</p>
 
@@ -45,7 +45,7 @@
         <h2>4. Daten, die du in der App erstellst</h2>
         <p>FlashAI speichert Decks, Karteikarten, Bilder, Audio, Lernfortschritt, Wiederholungspläne, Lernserien und Einstellungen für Erinnerungen, um die Funktionen bereitzustellen, die du nutzt. Wenn du Feedback sendest, können dessen Inhalt sowie dein Name und deine E-Mail-Adresse gespeichert werden, um deine Anfrage zu bearbeiten.</p>
         <p>Wenn du Lernerinnerungen aktivierst, speichert FlashAI das Benachrichtigungstoken deines Geräts, verknüpft mit deinem Konto und deiner Plattform, um Erinnerungen zu senden. Wenn du Erinnerungen ausschaltest oder dich abmeldest, wird das Token auf dem Gerät nicht mehr für Benachrichtigungen verwendet. Die App-Sprache, die du wählst, wird ebenfalls in deinem Profil gespeichert, damit Erinnerungen und andere Servernachrichten in dieser Sprache gesendet werden.</p>
-        <p>FlashAI sendet Daten erst an OpenAI, nachdem du im Dialog „KI-Berechtigung“ gesondert eingewilligt hast. Die Berechtigung für Kamera oder Fotomediathek und das Lesen dieser Erklärung ersetzen nicht die Einwilligung zur Übermittlung von Daten an OpenAI.</p>
+        <p>FlashAI sendet Daten erst an OpenAI, nachdem du im Dialog „KI-Berechtigung“ gesondert eingewilligt hast. Die Berechtigung für Kamera, Mikrofon oder Fotomediathek und das Lesen dieser Erklärung ersetzen nicht die Einwilligung zur Übermittlung von Daten an OpenAI.</p>
 
         <h2>4a. Weitergabe von Daten an OpenAI für KI-Funktionen</h2>
         <p>FlashAI nutzt OpenAI, um KI-Funktionen bereitzustellen, und Microsoft Azure AI Speech, um die Aussprache zu bewerten. Die Daten werden über den Server von FlashAI bei Supabase zur Verarbeitung an diese Anbieter gesendet.</p>
@@ -55,6 +55,7 @@
           <li>Beschreibungen, Vokabeln, Beispiele und Deck-Themen, die zur Erstellung von Illustrationen oder Titelbildern verwendet werden.</li>
           <li>Texte, die von einer KI-Stimme vorgelesen werden.</li>
           <li>Im Modus „Aussprache“: Eine kurze Aufnahme deiner Stimme beim Vorlesen des Wortes (höchstens 6 Sekunden) wird zusammen mit diesem Wort an Microsoft Azure AI Speech gesendet, um deine Aussprache zu bewerten. FlashAI speichert die Aufnahme nicht und nutzt das Mikrofon nur, wenn du die Aufnahmetaste drückst.</li>
+          <li>In Sprachgesprächen mit dem KI-Tutor wird deine Stimme live vom Mikrofon an OpenAI übertragen, damit die KI sofort antworten kann, zusammen mit den Deck- und Karteikarteninhalten, die der Tutor für dich nutzt oder erstellt. Nachrichten, die du tippst, werden zusammen mit dem neuesten Teil des Gesprächs über den Server von FlashAI an OpenAI gesendet, damit die KI schriftlich antworten kann. Wenn der Tutor dich während eines Sprachgesprächs bittet, auf „Bestätigen“ zu tippen, aber keine Schaltfläche erscheint, wird der neueste Teil des Gesprächs als Text über den Server von FlashAI an OpenAI gesendet, damit die App diese Schaltfläche anzeigen kann. Wenn du ein früheres Gespräch fortsetzt, wird sein neuester Teil erneut an OpenAI gesendet, damit die KI den Zusammenhang kennt. Transkripte werden auf deinem Gerät im Gesprächsverlauf gespeichert (du kannst sie löschen) und nicht auf dem Server von FlashAI gespeichert; FlashAI speichert kein Audio, sondern nur die Zeiten der Sitzung, um die Nutzung zu erfassen. Das Mikrofon wird nur verwendet, solange ein Gespräch geöffnet ist. Ob du sprichst oder tippst: Der Inhalt des Bildschirms, auf dem du den Tutor nutzt (etwa die Wörter eines Decks oder deine Lernserie), wird mitgesendet, damit er auf das antworten kann, was du siehst. Auch dein Lernfortschritt (etwa neue, gerade gelernte, beherrschte, fällige und oft vergessene Karten, wann du zuletzt gelernt hast und deine Lernserie) wird mitgesendet, damit die KI dir das Passende vorschlagen kann: für das geöffnete Deck oder, wenn du den Tutor von der Startseite aus nutzt, für alle deine Decks.</li>
         </ul>
 
         <h2>4b. Erteilen und Widerrufen der KI-Berechtigung</h2>
@@ -71,6 +72,10 @@
         <h2>4d. Aussprache-Test, bevor du ein Konto hast</h2>
         <p>Im Test, wenn du die App zum ersten Mal installierst, wird – wenn du zustimmst – eine kurze Aufnahme deiner Stimme beim Vorlesen des Wortes (höchstens 6 Sekunden) zusammen mit diesem Wort über den Server von FlashAI zur Bewertung an Microsoft Azure AI Speech gesendet; FlashAI speichert die Aufnahme nicht. Um die Zahl der Bewertungen zu begrenzen, speichert der Server etwa 3 Tage lang eine zufällige ID dieser App-Installation und einen gesalzenen Hash deiner IP-Adresse (FlashAI speichert die IP-Adresse nicht).</p>
 
+        <h2>4e. Sprachgespräche mit dem KI-Tutor</h2>
+        <p>Wenn du im Dialog „KI-Berechtigung“ eingewilligt hast und ein Sprachgespräch mit dem KI-Tutor startest, nutzt die App das Mikrofon und überträgt deine Stimme in Echtzeit an OpenAI, damit die KI zuhören und per Sprache antworten kann. Nachrichten, die du tippst, werden zusammen mit dem neuesten Teil des Gesprächs über den Server von FlashAI an OpenAI gesendet, damit die KI schriftlich antworten kann. Wenn der Tutor dich während eines Sprachgesprächs bittet, auf „Bestätigen“ zu tippen, aber keine Schaltfläche erscheint, wird der neueste Teil des Gesprächs als Text über den Server von FlashAI an OpenAI gesendet, damit die App diese Schaltfläche anzeigen kann. Wenn du ein früheres Gespräch fortsetzt, wird sein neuester Teil erneut an OpenAI gesendet, damit die KI den Zusammenhang kennt. Das Mikrofon wird nur verwendet, solange das Gespräch geöffnet ist.</p>
+        <p>Was du und die KI sagen, einschließlich der Nachrichten, die du tippst, wird auf deinem Gerät im Gesprächsverlauf gespeichert (je Deck und für die Startseite höchstens die 30 neuesten Gespräche, insgesamt nicht mehr als 200), damit du es noch einmal lesen kannst; du kannst jedes Gespräch einzeln löschen, und der Verlauf auf dem Gerät wird gelöscht, wenn du dein Konto löschst. FlashAI speichert weder das Audio noch das Transkript auf seinem Server; der Server von FlashAI speichert nur Beginn, Ende und Dauer der Sitzung, um die Nutzung zu erfassen. Auf deinen Wunsch kann der Tutor Decks und Karteikarten in deinem Konto erstellen; sie werden wie selbst erstellte Decks und Karteikarten gespeichert. Von OpenAI empfangene Daten werden wie in Abschnitt 7 beschrieben behandelt.</p>
+
         <h2>5. Wofür wir die Daten verwenden</h2>
         <ul>
           <li>Authentifizierung, Anmeldung und Schutz deines Kontos.</li>
@@ -82,10 +87,11 @@
           <li>Senden von Lernerinnerungen, wenn du Benachrichtigungen aktivierst.</li>
           <li>Messung der grundlegenden Nutzung von Funktionen und Bearbeitung von Feedback.</li>
           <li>Erfassung von Empfehlungscodes, Gutschrift von AI Credits, Berechnung von Provisionen und deren Auszahlung per PayPal an Empfehlungspartner.</li>
+          <li>Verwaltung der Nutzerliste und Versand von E-Mails zu Produkt, neuen Funktionen oder Angeboten an die E-Mail-Adresse deines Kontos. Jede E-Mail enthält einen Link zum jederzeitigen Abbestellen.</li>
         </ul>
 
         <h2>6. Dienste für Speicherung und Verarbeitung</h2>
-        <p>FlashAI nutzt Supabase für Authentifizierung und Datenspeicherung, OpenAI für KI-Funktionen, Microsoft Azure AI Speech zur Bewertung der Aussprache, Apple oder Google für die Anmeldung über soziale Netzwerke, RevenueCat zusammen mit dem App Store oder Google Play, um Käufe und den Zugang zu Plänen zu verwalten, PayPal für die Auszahlung von Provisionen an Empfehlungspartner sowie Cloudflare für Empfehlungslinks und die Partnerseite im Web. Diese Anbieter verarbeiten Daten nach ihren eigenen Richtlinien.</p>
+        <p>FlashAI nutzt Supabase für Authentifizierung und Datenspeicherung, OpenAI für KI-Funktionen, Microsoft Azure AI Speech zur Bewertung der Aussprache, Apple oder Google für die Anmeldung über soziale Netzwerke, RevenueCat zusammen mit dem App Store oder Google Play, um Käufe und den Zugang zu Plänen zu verwalten, PayPal für die Auszahlung von Provisionen an Empfehlungspartner, Brevo für die Verwaltung der Nutzerliste und den E-Mail-Versand (FlashAI übermittelt an Brevo nur deine E-Mail-Adresse, deinen Anzeigenamen, die App-Sprache, die Anmeldeart, das Erstellungsdatum des Kontos und deinen aktuellen Plan) sowie Cloudflare für Empfehlungslinks und die Partnerseite im Web. Diese Anbieter verarbeiten Daten nach ihren eigenen Richtlinien.</p>
         <p>Empfänger von Daten müssen ein Datenschutzniveau bieten, das den Zusagen von FlashAI in dieser Erklärung entspricht, einschließlich Sicherheit, Zweckbindung und Zugriffskontrolle. Wir nutzen die API-Dienste von OpenAI gemäß den Datenverarbeitungsbedingungen des Anbieters und erlauben nicht, dass Nutzerdaten für Werbung verwendet werden.</p>
         <p>FlashAI verkauft deine personenbezogenen Daten nicht an Dritte.</p>
 
@@ -97,6 +103,7 @@
         <h2>8. Deine Rechte und Anfragen</h2>
         <p>Du kannst dein Konto in der App unter „Profil → Konto löschen“ einsehen und löschen. Das Löschen ist endgültig und entfernt die personenbezogenen Daten und Lerndaten, die mit dem Konto verknüpft sind. Bei Konten mit „Mit Apple anmelden“ bestätigt die App beim Löschen erneut deine Identität und widerruft den Zugriff über „Mit Apple anmelden“.</p>
         <p>Das Löschen deines FlashAI-Kontos kündigt kein Abonnement, das über den App Store oder Google Play abgeschlossen wurde. Kündige es separat in den Abo-Einstellungen des Stores, um eine Verlängerung zu vermeiden. Bei Anfragen zu deinen Daten kannst du dich auch an <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a> wenden.</p>
+        <p>Du kannst Produkt- und Angebots-E-Mails jederzeit über den Abmeldelink in der E-Mail oder per Nachricht an <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a> abbestellen. Transaktions- oder kontobezogene E-Mails können bei Bedarf weiterhin gesendet werden. Wenn du dein Konto löschst, wird auch deine E-Mail-Adresse aus der Versandliste entfernt.</p>
 
         <h2>9. Änderungen dieser Erklärung</h2>
         <p>Wir können diese <a href="https://truonghuy10.github.io/flashai-privacy-policy/de/">Datenschutzerklärung</a> aktualisieren, wenn sich Funktionen, Dienste oder einschlägige Vorschriften ändern. Die neue Fassung wird mit dem Aktualisierungsdatum oben auf dieser Seite veröffentlicht.</p>

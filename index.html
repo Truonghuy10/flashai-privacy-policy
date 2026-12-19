@@ -22,7 +22,7 @@
     <main>
       <article>
         <h1>Chính sách quyền riêng tư</h1>
-        <p class="updated">FlashAI · Cập nhật lần cuối: 22/11/2026</p>
+        <p class="updated">FlashAI · Cập nhật lần cuối: 15/12/2026</p>
         <p>Chính sách này giải thích cách FlashAI thu thập, sử dụng và bảo vệ thông tin khi bạn sử dụng ứng dụng. Việc đọc chính sách không đồng nghĩa với cho phép gửi dữ liệu đến OpenAI; tính năng AI yêu cầu sự đồng ý riêng của bạn.</p>
 
         <h2>1. Đơn vị phụ trách</h2>
@@ -43,7 +43,7 @@
         <h2>4. Dữ liệu bạn chủ động tạo trong ứng dụng</h2>
         <p>FlashAI lưu deck, flashcard, ảnh, audio, tiến độ học, lịch ôn tập, chuỗi ngày học và tùy chọn nhắc học để cung cấp các tính năng bạn sử dụng. Nếu bạn gửi phản hồi, nội dung phản hồi cùng tên và email có thể được lưu để xử lý yêu cầu.</p>
         <p>Nếu bạn bật lời nhắc học, FlashAI lưu token thông báo riêng của thiết bị, gắn với tài khoản và nền tảng để gửi lời nhắc. Khi bạn tắt lời nhắc hoặc đăng xuất, token trên thiết bị được vô hiệu hóa cho việc gửi thông báo. Ngôn ngữ ứng dụng bạn chọn cũng được lưu trong hồ sơ để gửi lời nhắc học và các thông báo từ máy chủ bằng ngôn ngữ đó.</p>
-        <p>FlashAI chỉ gửi dữ liệu cho OpenAI sau khi bạn đồng ý riêng trong hộp thoại Quyền sử dụng AI. Quyền camera hoặc thư viện ảnh và việc đọc chính sách này không thay thế sự đồng ý gửi dữ liệu cho OpenAI.</p>
+        <p>FlashAI chỉ gửi dữ liệu cho OpenAI sau khi bạn đồng ý riêng trong hộp thoại Quyền sử dụng AI. Quyền camera, micro hoặc thư viện ảnh và việc đọc chính sách này không thay thế sự đồng ý gửi dữ liệu cho OpenAI.</p>
 
         <h2>4a. Chia sẻ dữ liệu với OpenAI cho tính năng AI</h2>
         <p>FlashAI sử dụng OpenAI để cung cấp các tính năng AI và Microsoft Azure AI Speech để chấm điểm phát âm. Dữ liệu được gửi qua máy chủ FlashAI trên Supabase đến các nhà cung cấp này để xử lý.</p>
@@ -53,6 +53,7 @@
           <li>Nội dung mô tả, từ vựng, ví dụ và chủ đề deck dùng để tạo hình minh họa hoặc ảnh bìa.</li>
           <li>Văn bản cần đọc để tạo giọng đọc AI.</li>
           <li>Trong chế độ Phát âm: đoạn ghi âm ngắn giọng bạn đọc từ vựng (tối đa 6 giây) và từ vựng đó được gửi đến Microsoft Azure AI Speech để chấm điểm phát âm. FlashAI không lưu bản ghi âm; chỉ dùng micro khi bạn nhấn nút ghi âm.</li>
+          <li>Khi trò chuyện bằng giọng nói với gia sư AI: giọng nói của bạn được truyền trực tiếp từ micro đến OpenAI để AI trả lời ngay, cùng nội dung deck và flashcard mà gia sư dùng hoặc tạo cho bạn. Tin nhắn bạn gõ được gửi qua máy chủ FlashAI đến OpenAI, cùng phần gần nhất của cuộc trò chuyện, để AI trả lời bằng chữ. Trong cuộc gọi, nếu gia sư nhắc bạn bấm Xác nhận mà nút chưa hiện, phần gần nhất của cuộc gọi (dạng chữ) được gửi qua máy chủ FlashAI đến OpenAI để ứng dụng hiện đúng nút đó. Khi bạn trò chuyện tiếp một cuộc trò chuyện cũ, phần gần nhất của lời thoại đó được gửi lại đến OpenAI để AI nhớ ngữ cảnh. Lời thoại được lưu trên thiết bị của bạn trong Lịch sử trò chuyện (bạn có thể xóa) và không được lưu trên máy chủ FlashAI; FlashAI không lưu âm thanh, chỉ lưu thời gian của phiên để tính mức sử dụng. Micro chỉ được dùng khi phiên trò chuyện đang mở. Dù bạn nói hay gõ, nội dung trên màn hình nơi bạn dùng gia sư (như các từ trong deck hoặc chuỗi ngày học) cũng được gửi đi, để AI trả lời về những gì bạn đang xem. Tiến độ học của bạn (như thẻ mới, đang học, đã thuộc, đến hạn, hay quên, lần học gần nhất và chuỗi ngày học) cũng được gửi đến OpenAI để AI gợi ý đúng thứ bạn cần: của bộ thẻ đang mở, hoặc của mọi bộ thẻ khi bạn dùng gia sư từ Trang chủ.</li>
         </ul>
 
         <h2>4b. Lựa chọn và thu hồi quyền sử dụng AI</h2>
@@ -69,6 +70,10 @@
         <h2>4d. Dùng thử phát âm khi chưa có tài khoản</h2>
         <p>Trong phần dùng thử khi mới cài ứng dụng, nếu bạn đồng ý, đoạn ghi âm ngắn giọng bạn đọc từ vựng (tối đa 6 giây) và từ vựng đó được gửi qua máy chủ FlashAI đến Microsoft Azure AI Speech để chấm điểm; FlashAI không lưu bản ghi âm. Để giới hạn số lượt chấm, máy chủ lưu một mã ngẫu nhiên của bản cài đặt ứng dụng này và một mã băm có muối của địa chỉ IP (FlashAI không lưu địa chỉ IP) trong khoảng 3 ngày.</p>
 
+        <h2>4e. Trò chuyện bằng giọng nói với gia sư AI</h2>
+        <p>Khi bạn đã đồng ý trong hộp thoại Quyền sử dụng AI và mở phiên trò chuyện bằng giọng nói với gia sư AI, ứng dụng dùng micro và truyền giọng nói của bạn theo thời gian thực đến OpenAI để AI nghe và trả lời bằng giọng nói. Tin nhắn bạn gõ được gửi qua máy chủ FlashAI đến OpenAI, cùng phần gần nhất của cuộc trò chuyện, để AI trả lời bằng chữ. Trong cuộc gọi, nếu gia sư nhắc bạn bấm Xác nhận mà nút chưa hiện, phần gần nhất của cuộc gọi (dạng chữ) được gửi qua máy chủ FlashAI đến OpenAI để ứng dụng hiện đúng nút đó. Khi bạn trò chuyện tiếp một cuộc trò chuyện cũ, phần gần nhất của lời thoại đó được gửi lại đến OpenAI để AI nhớ ngữ cảnh. Micro chỉ được dùng khi phiên trò chuyện đang mở.</p>
+        <p>Lời thoại của bạn và của AI, kể cả tin nhắn bạn gõ, được lưu trên thiết bị của bạn trong Lịch sử trò chuyện (mỗi deck và Trang chủ giữ tối đa 30 cuộc gần nhất, tổng cộng không quá 200) để bạn xem lại; bạn có thể xóa từng cuộc trò chuyện, và lịch sử trên thiết bị bị xóa khi bạn xóa tài khoản. FlashAI không lưu âm thanh và không lưu lời thoại trên máy chủ FlashAI; máy chủ FlashAI chỉ lưu thời điểm bắt đầu, kết thúc và thời lượng của phiên để tính mức sử dụng. Khi bạn yêu cầu, gia sư có thể tạo deck và flashcard trong tài khoản của bạn; nội dung này được lưu như deck và flashcard bạn tự tạo. Dữ liệu OpenAI đã nhận được xử lý như mô tả tại mục 7.</p>
+
         <h2>5. Mục đích sử dụng thông tin</h2>
         <ul>
           <li>Xác thực, đăng nhập và bảo vệ tài khoản.</li>
@@ -80,10 +85,11 @@
           <li>Gửi lời nhắc học nếu bạn bật thông báo.</li>
           <li>Đo lường hoạt động cơ bản của tính năng và xử lý phản hồi.</li>
           <li>Ghi nhận mã giới thiệu, tặng AI Credits, tính Commission và chuyển Commission cho đối tác giới thiệu qua PayPal.</li>
+          <li>Quản lý danh sách người dùng và gửi email về sản phẩm, tính năng mới hoặc ưu đãi đến địa chỉ email tài khoản của bạn. Mỗi email có liên kết để bạn hủy nhận bất kỳ lúc nào.</li>
         </ul>
 
         <h2>6. Dịch vụ lưu trữ và xử lý</h2>
-        <p>FlashAI sử dụng Supabase để xác thực và lưu trữ dữ liệu; OpenAI cho các tính năng AI; Microsoft Azure AI Speech để chấm điểm phát âm; Apple hoặc Google cho đăng nhập xã hội; RevenueCat cùng App Store hoặc Google Play để quản lý giao dịch và quyền sử dụng gói; PayPal để chuyển Commission cho đối tác giới thiệu; và Cloudflare để chạy link giới thiệu và trang đối tác trên web. Các nhà cung cấp xử lý dữ liệu theo chính sách riêng của họ.</p>
+        <p>FlashAI sử dụng Supabase để xác thực và lưu trữ dữ liệu; OpenAI cho các tính năng AI; Microsoft Azure AI Speech để chấm điểm phát âm; Apple hoặc Google cho đăng nhập xã hội; RevenueCat cùng App Store hoặc Google Play để quản lý giao dịch và quyền sử dụng gói; PayPal để chuyển Commission cho đối tác giới thiệu; Brevo để quản lý danh sách người dùng và gửi email (FlashAI chỉ gửi cho Brevo địa chỉ email, tên hiển thị, ngôn ngữ ứng dụng, cách đăng nhập, ngày tạo tài khoản và gói đang dùng); và Cloudflare để chạy link giới thiệu và trang đối tác trên web. Các nhà cung cấp xử lý dữ liệu theo chính sách riêng của họ.</p>
         <p>Các bên nhận dữ liệu phải cung cấp mức bảo vệ dữ liệu tương đương với các cam kết của FlashAI trong chính sách này, gồm bảo mật, hạn chế mục đích sử dụng và kiểm soát truy cập. Chúng tôi sử dụng dịch vụ API của OpenAI và các điều khoản xử lý dữ liệu của nhà cung cấp; không cho phép dùng dữ liệu người dùng cho quảng cáo.</p>
         <p>FlashAI không bán thông tin cá nhân của bạn cho bên thứ ba.</p>
 
@@ -95,6 +101,7 @@
         <h2>8. Quyền và yêu cầu của bạn</h2>
         <p>Bạn có thể xem và xóa tài khoản trong ứng dụng tại Hồ sơ → Xóa tài khoản. Việc xóa tài khoản là vĩnh viễn và xóa dữ liệu cá nhân cùng dữ liệu học tập gắn với tài khoản. Với tài khoản đăng nhập Apple, ứng dụng sẽ xác minh lại và thu hồi quyền Sign in with Apple khi xóa.</p>
         <p>Xóa tài khoản FlashAI không hủy gói đăng ký qua App Store hoặc Google Play. Hãy hủy riêng trong phần cài đặt đăng ký của cửa hàng để tránh gia hạn. Bạn cũng có thể liên hệ <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a> về yêu cầu dữ liệu.</p>
+        <p>Bạn có thể ngừng nhận email về sản phẩm và ưu đãi bất kỳ lúc nào bằng liên kết hủy đăng ký trong email hoặc bằng cách liên hệ <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a>. Email giao dịch hoặc liên quan đến tài khoản vẫn có thể được gửi khi cần. Khi bạn xóa tài khoản, địa chỉ email của bạn cũng bị xóa khỏi danh sách gửi email.</p>
 
         <h2>9. Thay đổi chính sách</h2>
         <p>Chúng tôi có thể cập nhật <a href="https://truonghuy10.github.io/flashai-privacy-policy/">Chính sách quyền riêng tư</a> khi tính năng, dịch vụ hoặc quy định liên quan thay đổi. Phiên bản mới sẽ được cập nhật trên trang này cùng ngày cập nhật ở đầu văn bản.</p>

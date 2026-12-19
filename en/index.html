@@ -23,7 +23,7 @@
     <main>
       <article>
         <h1>Privacy Policy</h1>
-        <p class="updated">FlashAI · Last updated: November 22, 2026</p>
+        <p class="updated">FlashAI · Last updated: December 15, 2026</p>
         <p>This policy explains how FlashAI collects, uses and protects information when you use the app. Reading this policy does not mean you allow data to be sent to OpenAI; AI features require your separate consent.</p>
 
         <h2>1. Who is responsible</h2>
@@ -44,7 +44,7 @@
         <h2>4. Data you create in the app</h2>
         <p>FlashAI stores decks, flashcards, images, audio, study progress, review schedules, study streaks and reminder preferences to provide the features you use. If you send feedback, its content, along with your name and email, may be stored to handle your request.</p>
         <p>If you turn on study reminders, FlashAI stores your device’s notification token, linked to your account and platform, to send reminders. When you turn reminders off or sign out, the token on the device is disabled for notifications. The app language you choose is also stored in your profile so that reminders and other server messages are sent in that language.</p>
-        <p>FlashAI only sends data to OpenAI after you give separate consent in the AI Permission dialog. Camera or photo library permission, and reading this policy, do not replace consent to send data to OpenAI.</p>
+        <p>FlashAI only sends data to OpenAI after you give separate consent in the AI Permission dialog. Camera, microphone or photo library permission, and reading this policy, do not replace consent to send data to OpenAI.</p>
 
         <h2>4a. Sharing data with OpenAI for AI features</h2>
         <p>FlashAI uses OpenAI to provide AI features and Microsoft Azure AI Speech to score pronunciation. Data is sent through FlashAI’s server on Supabase to these providers for processing.</p>
@@ -54,6 +54,7 @@
           <li>Descriptions, vocabulary, examples and deck topics used to create illustrations or cover images.</li>
           <li>Text to be read aloud by an AI voice.</li>
           <li>In Pronunciation mode: a short recording of your voice reading the word (up to 6 seconds) is sent, together with that word, to Microsoft Azure AI Speech to score your pronunciation. FlashAI does not store the recording and only uses the microphone when you press the record button.</li>
+          <li>In voice conversations with the AI tutor: your voice is streamed live from the microphone to OpenAI so the AI can reply right away, along with the deck and flashcard content the tutor uses or creates for you. Messages you type are sent through FlashAI’s server to OpenAI, together with the recent part of the conversation, to get a text reply. During a voice call, if the tutor asks you to tap Confirm but no button has appeared, the recent part of the call, as text, is sent through FlashAI’s server to OpenAI so the app can show that button. When you continue an earlier conversation, its most recent part is sent to OpenAI again so the AI remembers the context. Transcripts are saved on your device in Conversation history (you can delete them) and are not stored on FlashAI’s server; FlashAI does not store the audio, only the session times to measure usage. The microphone is only used while a conversation is open. Whether you speak or type, the content of the screen you use the tutor on (such as a deck's words or your streak) is sent too, so it can answer about what you see. Your study progress (such as new, learning, mastered, due and often forgotten cards, when you last studied and your streak) is sent too, so the AI can suggest what you need: for the deck you have open, or for all your decks when you use the tutor from Home.</li>
         </ul>
 
         <h2>4b. Choosing and withdrawing AI permission</h2>
@@ -70,6 +71,10 @@
         <h2>4d. Pronunciation trial before you have an account</h2>
         <p>In the trial when you first install the app, if you agree, a short recording of your voice reading the word (up to 6 seconds) is sent, together with that word, through FlashAI’s server to Microsoft Azure AI Speech to be scored; FlashAI does not store the recording. To limit the number of scored attempts, the server stores a random ID of this app install and a salted hash of your IP address (FlashAI does not store the IP address) for about 3 days.</p>
 
+        <h2>4e. Voice conversations with the AI tutor</h2>
+        <p>When you have given consent in the AI Permission dialog and open a voice conversation with the AI tutor, the app uses the microphone and streams your voice in real time to OpenAI so the AI can listen and reply by voice. Messages you type are sent through FlashAI’s server to OpenAI, together with the recent part of the conversation, to get a text reply. During a voice call, if the tutor asks you to tap Confirm but no button has appeared, the recent part of the call, as text, is sent through FlashAI’s server to OpenAI so the app can show that button. When you continue an earlier conversation, its most recent part is sent to OpenAI again so the AI remembers the context. The microphone is only used while the conversation is open.</p>
+        <p>What you and the AI say, including messages you type, is saved on your device in Conversation history (up to the 30 most recent for each deck and for Home, and no more than 200 in all) so you can read it again; you can delete each conversation, and the history on the device is deleted when you delete your account. FlashAI does not store the audio or the transcript on its server; FlashAI’s server only stores the session’s start time, end time and length to measure usage. When you ask, the tutor can create decks and flashcards in your account; they are stored like decks and flashcards you create yourself. Data received by OpenAI is handled as described in section 7.</p>
+
         <h2>5. How we use information</h2>
         <ul>
           <li>Authenticating you, signing you in and protecting your account.</li>
@@ -81,10 +86,11 @@
           <li>Sending study reminders if you turn on notifications.</li>
           <li>Measuring basic feature activity and handling feedback.</li>
           <li>Recording referral codes, giving AI Credits, calculating commissions and paying them to referral partners by PayPal.</li>
+          <li>Managing the user list and sending emails about the product, new features or offers to your account email address. Every email has a link to unsubscribe at any time.</li>
         </ul>
 
         <h2>6. Storage and processing services</h2>
-        <p>FlashAI uses Supabase for authentication and data storage; OpenAI for AI features; Microsoft Azure AI Speech to score pronunciation; Apple or Google for social sign-in; RevenueCat with the App Store or Google Play to manage purchases and plan access; PayPal to send commission to referral partners; and Cloudflare to run referral links and the partner web page. These providers process data under their own policies.</p>
+        <p>FlashAI uses Supabase for authentication and data storage; OpenAI for AI features; Microsoft Azure AI Speech to score pronunciation; Apple or Google for social sign-in; RevenueCat with the App Store or Google Play to manage purchases and plan access; PayPal to send commission to referral partners; Brevo to manage the user list and send emails (FlashAI sends Brevo only your email address, display name, app language, sign-in method, account creation date and current plan); and Cloudflare to run referral links and the partner web page. These providers process data under their own policies.</p>
         <p>Recipients of data must provide a level of data protection equivalent to FlashAI’s commitments in this policy, including security, purpose limitation and access control. We use OpenAI’s API services under the provider’s data processing terms, and we do not allow user data to be used for advertising.</p>
         <p>FlashAI does not sell your personal information to third parties.</p>
 
@@ -96,6 +102,7 @@
         <h2>8. Your rights and requests</h2>
         <p>You can view and delete your account in the app at Profile → Delete Account. Deleting your account is permanent and deletes the personal data and study data linked to it. For accounts that use Sign in with Apple, the app verifies you again and revokes Sign in with Apple access when you delete the account.</p>
         <p>Deleting your FlashAI account does not cancel a subscription made through the App Store or Google Play. Cancel it separately in the store’s subscription settings to avoid renewal. You can also contact <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a> about data requests.</p>
+        <p>You can stop receiving product and offer emails at any time with the unsubscribe link in the email, or by contacting <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a>. Transactional or account-related emails may still be sent when needed. When you delete your account, your email address is also removed from the mailing list.</p>
 
         <h2>9. Changes to this policy</h2>
         <p>We may update this <a href="https://truonghuy10.github.io/flashai-privacy-policy/en/">Privacy Policy</a> when features, services or related regulations change. The new version will be posted on this page, with the update date at the top.</p>

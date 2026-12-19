@@ -23,7 +23,7 @@
     <main>
       <article>
         <h1>Politique de confidentialité</h1>
-        <p class="updated">FlashAI · Dernière mise à jour : 22 novembre 2026</p>
+        <p class="updated">FlashAI · Dernière mise à jour : 15 décembre 2026</p>
         <p class="note">Cette page est une traduction. En cas de divergence, la <a href="https://truonghuy10.github.io/flashai-privacy-policy/en/">version anglaise</a> prévaut.</p>
         <p>Cette politique explique comment FlashAI collecte, utilise et protège les informations lorsque tu utilises l'application. Lire cette politique ne signifie pas que tu autorises l'envoi de données à OpenAI ; les fonctionnalités d'IA nécessitent ton consentement distinct.</p>
 
@@ -45,7 +45,7 @@
         <h2>4. Données que tu crées dans l'application</h2>
         <p>FlashAI enregistre les decks, les cartes mémoire, les images, l'audio, ta progression, les plannings de révision, les séries de jours d'étude et les préférences de rappel afin de fournir les fonctionnalités que tu utilises. Si tu envoies un avis, son contenu, ainsi que ton nom et ton adresse e-mail, peuvent être conservés pour traiter ta demande.</p>
         <p>Si tu actives les rappels d'étude, FlashAI enregistre le jeton de notification de ton appareil, associé à ton compte et à ta plateforme, pour t'envoyer des rappels. Lorsque tu désactives les rappels ou que tu te déconnectes, le jeton de l'appareil n'est plus utilisé pour les notifications. La langue de l'application que tu choisis est aussi enregistrée dans ton profil, afin d'envoyer les rappels et les autres messages du serveur dans cette langue.</p>
-        <p>FlashAI n'envoie des données à OpenAI qu'après ton consentement distinct dans la boîte de dialogue « Autorisation IA ». L'autorisation d'accès à l'appareil photo ou à la photothèque, ainsi que la lecture de cette politique, ne remplacent pas le consentement à l'envoi de données à OpenAI.</p>
+        <p>FlashAI n'envoie des données à OpenAI qu'après ton consentement distinct dans la boîte de dialogue « Autorisation IA ». L'autorisation d'accès à l'appareil photo, au micro ou à la photothèque, ainsi que la lecture de cette politique, ne remplacent pas le consentement à l'envoi de données à OpenAI.</p>
 
         <h2>4a. Partage de données avec OpenAI pour les fonctionnalités d'IA</h2>
         <p>FlashAI utilise OpenAI pour fournir les fonctionnalités d'IA et Microsoft Azure AI Speech pour évaluer la prononciation. Les données sont envoyées à ces fournisseurs, pour traitement, via le serveur de FlashAI hébergé chez Supabase.</p>
@@ -55,6 +55,7 @@
           <li>Les descriptions, le vocabulaire, les exemples et les thèmes de deck utilisés pour créer des illustrations ou des images de couverture.</li>
           <li>Le texte à lire à voix haute par une voix d'IA.</li>
           <li>En mode Prononciation : un court enregistrement de ta voix lisant le mot (6 secondes maximum) est envoyé, avec ce mot, à Microsoft Azure AI Speech pour évaluer ta prononciation. FlashAI ne conserve pas l'enregistrement et n'utilise le micro que lorsque tu appuies sur le bouton d'enregistrement.</li>
+          <li>Pendant les conversations vocales avec le tuteur IA : ta voix est transmise en direct du micro à OpenAI pour que l'IA réponde aussitôt, avec le contenu des decks et des cartes que le tuteur utilise ou crée pour toi. Les messages que tu tapes sont envoyés à OpenAI en passant par le serveur de FlashAI, avec la partie récente de la conversation, pour que l'IA réponde par écrit. Pendant un appel vocal, si le tuteur te demande de toucher Confirmer alors qu'aucun bouton n'apparaît, la partie récente de l'appel est envoyée sous forme de texte à OpenAI en passant par le serveur de FlashAI, pour que l'application affiche ce bouton. Quand tu reprends une conversation précédente, sa partie la plus récente est de nouveau envoyée à OpenAI pour que l'IA se souvienne du contexte. Les transcriptions sont enregistrées sur ton appareil dans l'historique des conversations (tu peux les supprimer) et ne sont pas conservées sur le serveur de FlashAI ; FlashAI ne conserve pas l'audio, seulement les horaires de la session pour mesurer l'utilisation. Le micro n'est utilisé que pendant qu'une conversation est ouverte. Que tu parles ou écrives, le contenu de l'écran sur lequel tu utilises le tuteur (par exemple les mots d'un deck ou ta série) est aussi envoyé, pour qu'il réponde à propos de ce que tu vois. Ta progression (par exemple les cartes nouvelles, en cours, maîtrisées, à revoir et souvent oubliées, ta dernière révision et ta série) est aussi envoyée, pour que l'IA te propose ce qu'il te faut : celle du deck ouvert, ou celle de tous tes decks quand tu utilises le tuteur depuis l'accueil.</li>
         </ul>
 
         <h2>4b. Accorder et retirer l'autorisation IA</h2>
@@ -71,6 +72,10 @@
         <h2>4d. Essai de prononciation avant d'avoir un compte</h2>
         <p>Dans l'essai proposé à la première installation de l'application, si tu es d'accord, un court enregistrement de ta voix lisant le mot (6 secondes maximum) est envoyé, avec ce mot, via le serveur de FlashAI à Microsoft Azure AI Speech pour être évalué ; FlashAI ne conserve pas l'enregistrement. Pour limiter le nombre d'évaluations, le serveur conserve pendant environ 3 jours un identifiant aléatoire de cette installation de l'application et une empreinte salée de ton adresse IP (FlashAI ne conserve pas l'adresse IP).</p>
 
+        <h2>4e. Conversations vocales avec le tuteur IA</h2>
+        <p>Quand tu as donné ton consentement dans la boîte de dialogue « Autorisation IA » et que tu ouvres une conversation vocale avec le tuteur IA, l'application utilise le micro et transmet ta voix en temps réel à OpenAI pour que l'IA t'écoute et te réponde à voix haute. Les messages que tu tapes sont envoyés à OpenAI en passant par le serveur de FlashAI, avec la partie récente de la conversation, pour que l'IA réponde par écrit. Pendant un appel vocal, si le tuteur te demande de toucher Confirmer alors qu'aucun bouton n'apparaît, la partie récente de l'appel est envoyée sous forme de texte à OpenAI en passant par le serveur de FlashAI, pour que l'application affiche ce bouton. Quand tu reprends une conversation précédente, sa partie la plus récente est de nouveau envoyée à OpenAI pour que l'IA se souvienne du contexte. Le micro n'est utilisé que pendant que la conversation est ouverte.</p>
+        <p>Ce que toi et l'IA dites, y compris les messages que tu tapes, est enregistré sur ton appareil dans l'historique des conversations (jusqu'aux 30 conversations les plus récentes par deck et pour l'accueil, 200 au maximum en tout) pour que tu puisses le relire ; tu peux supprimer chaque conversation, et l'historique de l'appareil est supprimé quand tu supprimes ton compte. FlashAI ne conserve ni l'audio ni la transcription sur son serveur ; le serveur de FlashAI enregistre seulement l'heure de début, l'heure de fin et la durée de la session pour mesurer l'utilisation. À ta demande, le tuteur peut créer des decks et des cartes mémoire dans ton compte ; ils sont enregistrés comme les decks et cartes que tu crées toi-même. Les données reçues par OpenAI sont traitées comme décrit à la section 7.</p>
+
         <h2>5. Utilisation des informations</h2>
         <ul>
           <li>Authentifier ton compte, te connecter et protéger ton compte.</li>
@@ -82,10 +87,11 @@
           <li>Envoyer des rappels d'étude si tu actives les notifications.</li>
           <li>Mesurer l'utilisation de base des fonctionnalités et traiter les avis.</li>
           <li>Enregistrer les codes de parrainage, offrir des AI Credits, calculer les commissions et les verser aux partenaires par PayPal.</li>
+          <li>Gérer la liste des utilisateurs et envoyer des e-mails sur le produit, les nouvelles fonctionnalités ou des offres à l'adresse e-mail de ton compte. Chaque e-mail contient un lien pour te désabonner à tout moment.</li>
         </ul>
 
         <h2>6. Services de stockage et de traitement</h2>
-        <p>FlashAI utilise Supabase pour l'authentification et le stockage des données ; OpenAI pour les fonctionnalités d'IA ; Microsoft Azure AI Speech pour évaluer la prononciation ; Apple ou Google pour la connexion via les réseaux sociaux ; RevenueCat avec l'App Store ou Google Play pour gérer les achats et l'accès aux forfaits ; PayPal pour verser les commissions aux partenaires ; et Cloudflare pour les liens de parrainage et la page partenaire sur le web. Ces fournisseurs traitent les données selon leurs propres politiques.</p>
+        <p>FlashAI utilise Supabase pour l'authentification et le stockage des données ; OpenAI pour les fonctionnalités d'IA ; Microsoft Azure AI Speech pour évaluer la prononciation ; Apple ou Google pour la connexion via les réseaux sociaux ; RevenueCat avec l'App Store ou Google Play pour gérer les achats et l'accès aux forfaits ; PayPal pour verser les commissions aux partenaires ; Brevo pour gérer la liste des utilisateurs et envoyer des e-mails (FlashAI ne transmet à Brevo que ton adresse e-mail, ton nom affiché, la langue de l'application, le mode de connexion, la date de création du compte et ton forfait actuel) ; et Cloudflare pour les liens de parrainage et la page partenaire sur le web. Ces fournisseurs traitent les données selon leurs propres politiques.</p>
         <p>Les destinataires des données doivent offrir un niveau de protection équivalent aux engagements de FlashAI dans cette politique, notamment en matière de sécurité, de limitation des finalités et de contrôle d'accès. Nous utilisons les services d'API d'OpenAI conformément aux conditions de traitement des données du fournisseur et n'autorisons pas l'utilisation des données des utilisateurs à des fins publicitaires.</p>
         <p>FlashAI ne vend pas tes données personnelles à des tiers.</p>
 
@@ -97,6 +103,7 @@
         <h2>8. Tes droits et demandes</h2>
         <p>Tu peux consulter et supprimer ton compte dans l'application, dans « Profil → Supprimer le compte ». La suppression est définitive et efface les données personnelles et les données d'apprentissage liées au compte. Pour les comptes qui utilisent « Se connecter avec Apple », l'application vérifie à nouveau ton identité et révoque l'accès « Se connecter avec Apple » lors de la suppression.</p>
         <p>Supprimer ton compte FlashAI ne résilie pas un abonnement souscrit via l'App Store ou Google Play. Résilie-le séparément dans les réglages d'abonnement de la boutique pour éviter son renouvellement. Tu peux aussi contacter <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a> pour toute demande concernant tes données.</p>
+        <p>Tu peux arrêter de recevoir les e-mails sur le produit et les offres à tout moment avec le lien de désabonnement présent dans l'e-mail, ou en contactant <a href="mailto:hello.truonghuy@gmail.com">hello.truonghuy@gmail.com</a>. Des e-mails transactionnels ou liés au compte peuvent encore être envoyés si nécessaire. Quand tu supprimes ton compte, ton adresse e-mail est aussi retirée de la liste d'envoi.</p>
 
         <h2>9. Modifications de cette politique</h2>
         <p>Nous pouvons mettre à jour cette <a href="https://truonghuy10.github.io/flashai-privacy-policy/fr/">Politique de confidentialité</a> lorsque les fonctionnalités, les services ou la réglementation applicable changent. La nouvelle version sera publiée sur cette page, avec sa date de mise à jour en haut.</p>
